@@ -1,8 +1,12 @@
+
 # Amp-mura
 
-Team
--Name: Kristine Panganiban | Github: dplgsy | Role: Product Leader
--Name: Emannuelle Yabut | Github: ziggsty | Role: Backend
--Name: Frijida Gray Zamora | Github: frijidagray | Role: Frontend
--Name: Christiana Lorraine Mercado | Github: tiananana28 | Role: QA/Scrum Master
--Name: Mark John Ric Alvared | Github: garibaldi312005 | Role: QA/Scrum Master
+## Team 
+
+| Name | GitHub Username | Role |
+|---|---|---|
+| Kristine Panganiban | dplgsy | Product Leader |
+| Emmannuelle Yabut | ziggsty | Backend Developer |
+| Frijida Gray Zamora | friijidagray | Frontend Developer |
+| Christiana Lorraine Mercado | tiananana28 | QA / Scrum Master |
+| Mark John Ric Alvarez | garibaldi312005 | QA / Scrum Master |
