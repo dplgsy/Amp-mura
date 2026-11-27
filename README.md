@@ -5,7 +5,7 @@
 
 | Name | GitHub Username | Role |
 |---|---|---|
-| Kristine Panganiban | dplgsy | Product Leader |
+| Kristine Panganiban | dplgsy | Product Lead |
 | Emmannuelle Yabut | ziggsty | Backend Developer |
 | Frijida Gray Zamora | friijidagray | Frontend Developer |
 | Christiana Lorraine Mercado | tiananana28 | QA / Scrum Master |
